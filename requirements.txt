@@ -1,0 +1,7 @@
+ollama
+pdfplumber
+pandas
+python-dateutil
+streamlit
+plotly
+python-dotenv

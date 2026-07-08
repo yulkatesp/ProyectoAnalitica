@@ -1,6 +1,29 @@
+# Entorno virtual
+venv/
 .venv/
+
+# Variables de entorno (contienen API keys)
+.env
+.env.local
+
+# Python
 __pycache__/
 *.pyc
-.env
-.DS_Store
+*.pyo
+
+# Datos generados (se regeneran con el pipeline)
+datos/
+
+# Facturas originales (pueden contener info sensible)
 Facturas/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

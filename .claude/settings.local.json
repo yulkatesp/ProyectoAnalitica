@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"c:\\\\Users\\\\crsti\\\\proyectos a guadar\\\\Analisis_datos\\\\trab final\\\\Facturas\"; Get-ChildItem -Directory | ForEach-Object { Move-Item -Path $_.FullName -Destination \"pdfs\" -Force }; dir)"
+    ]
+  }
+}
